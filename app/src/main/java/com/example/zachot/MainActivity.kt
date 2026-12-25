@@ -16,7 +16,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
-
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.launch
@@ -119,7 +118,7 @@ fun MainScreen() {
                     Spacer(modifier = Modifier.height(8.dp))
 
                     Text(
-                        text = "%.2f €".format(total),
+                        text = "%.2f $".format(total),
                         color = Color.White,
                         fontSize = 32.sp,
                         fontWeight = FontWeight.Bold
@@ -408,7 +407,7 @@ fun AddExpenseDialog(
                         error = ""
                     },
                     label = {
-                        Text("Сумма (€)")
+                        Text("Сумма ($)")
                     },
                     singleLine = true,
                     keyboardOptions = KeyboardOptions(
@@ -572,7 +571,7 @@ fun ExpenseItem(
             ) {
 
                 Text(
-                    text = "%.2f €".format(expense.amount),
+                    text = "%.2f $".format(expense.amount),
                     fontWeight = FontWeight.Bold,
                     fontSize = 16.sp
                 )
